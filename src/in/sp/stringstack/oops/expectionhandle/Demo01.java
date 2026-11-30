@@ -14,7 +14,7 @@ public class Demo01 {
             int result = num1 /num2;
             System.out.println(result);
         } catch (Exception e) {
-            System.out.println("Give the Non - Zero IM       ");
+            System.out.println("Give the Non - Zero Number");
         }
         System.out.println("Connection Terminated");
     }
