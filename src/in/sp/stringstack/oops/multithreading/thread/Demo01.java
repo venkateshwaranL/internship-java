@@ -1,4 +1,4 @@
-package in.sp.stringstack.oops.multithreading;
+package in.sp.stringstack.oops.multithreading.thread;
 
 import java.util.Scanner;
 
