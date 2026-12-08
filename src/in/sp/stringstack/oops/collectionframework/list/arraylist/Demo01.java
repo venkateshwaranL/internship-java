@@ -1,4 +1,4 @@
-package in.sp.stringstack.oops.collectionframework.list;
+package in.sp.stringstack.oops.collectionframework.list.arraylist;
 
 import java.util.ArrayList;
 import java.util.ListIterator;
