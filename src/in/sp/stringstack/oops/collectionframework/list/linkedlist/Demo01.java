@@ -21,10 +21,10 @@ public class Demo01 {
 //        while (cursor.hasNext()){
 //            System.out.println(cursor.next());
 //        }
-//        ListIterator cursor = ll.listIterator(ll.size());
-//        while (cursor.hasPrevious()) {
-//            System.out.println(cursor.previous());
-//        }
+        ListIterator cursor = ll.listIterator(ll.size());
+        while (cursor.hasPrevious()) {
+            System.out.println(cursor.previous());
+        }
 //        for (int i=ll.size()-1;i>=0;i--){
 //            System.out.println(ll.get(i));
 //        }
