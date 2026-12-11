@@ -1,6 +1,5 @@
-package in.sp.stringstack.oops.collectionframework.set;
+package in.sp.stringstack.oops.collectionframework.set.treeset;
 
-import java.util.Iterator;
 import java.util.TreeSet;
 
 public class TreeSetExample {
