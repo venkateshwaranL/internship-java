@@ -47,9 +47,9 @@ public class StudentClass implements Comparable<StudentClass> {
 
 
     @Override
-    public int compareTo(StudentClass o) {
+    public int compareTo(StudentClass o2) {
         Integer value1 = this.id;
-        Integer value2 = o.id;
+        Integer value2 = o2.id;
         if (value1 > value2) {
             return 1;
         } else if (value2 > value1) {
