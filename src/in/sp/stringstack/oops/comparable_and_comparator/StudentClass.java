@@ -1,6 +1,6 @@
 package in.sp.stringstack.oops.comparable_and_comparator;
 
-public class StudentClass implements Comparable<StudentClass> {
+public class StudentClass /*implements Comparable<StudentClass>*/ {
 
     private int id;
     private String name;
@@ -46,16 +46,16 @@ public class StudentClass implements Comparable<StudentClass> {
     }
 
 
-    @Override
-    public int compareTo(StudentClass o2) {
-        Integer value1 = this.id;
-        Integer value2 = o2.id;
-        if (value1 > value2) {
-            return 1;
-        } else if (value2 > value1) {
-            return -1;
-        } else {
-            return 0;
-        }
-    }
+//    @Override
+//    public int compareTo(StudentClass o2) {
+//        Integer value1 = this.name.length();
+//        Integer value2 = o2.name.length();
+//        if (value1 > value2) {
+//            return 1;
+//        } else if (value2 > value1) {
+//            return -1;
+//        } else {
+//            return 0;
+//        }
+//    }
 }
